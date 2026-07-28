@@ -1,0 +1,41 @@
+{
+  "contacts": {
+    "primary_key": "crm_id",
+    "fields": {
+      "id": {"column": "crm_id", "type": "str", "required": true},
+      "email": {"column": "email", "type": "str", "required": true},
+      "firstName": {"column": "first_name", "type": "str"},
+      "lastName": {"column": "last_name", "type": "str"},
+      "companyId": {"column": "company_id", "type": "str"},
+      "lastModifiedDate": {"column": "crm_modified_at", "type": "datetime"},
+      "isDeleted": {"column": "is_deleted", "type": "bool"}
+    },
+    "ignore": []
+  },
+  "companies": {
+    "primary_key": "crm_id",
+    "fields": {
+      "id": {"column": "crm_id", "type": "str", "required": true},
+      "name": {"column": "name", "type": "str", "required": true},
+      "domain": {"column": "domain", "type": "str"},
+      "industry": {"column": "industry", "type": "str"},
+      "lastModifiedDate": {"column": "crm_modified_at", "type": "datetime"},
+      "isDeleted": {"column": "is_deleted", "type": "bool"}
+    },
+    "ignore": []
+  },
+  "deals": {
+    "primary_key": "crm_id",
+    "fields": {
+      "id": {"column": "crm_id", "type": "str", "required": true},
+      "dealName": {"column": "deal_name", "type": "str", "required": true},
+      "amount": {"column": "amount", "type": "float"},
+      "stage": {"column": "stage", "type": "str"},
+      "contactId": {"column": "contact_id", "type": "str"},
+      "companyId": {"column": "company_id", "type": "str"},
+      "lastModifiedDate": {"column": "crm_modified_at", "type": "datetime"},
+      "isDeleted": {"column": "is_deleted", "type": "bool"}
+    },
+    "ignore": []
+  }
+}

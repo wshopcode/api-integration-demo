@@ -1,0 +1,27 @@
+{
+  "elapsed_seconds": 1497.92,
+  "total_records_fetched": 58333,
+  "api_requests_made": 584,
+  "configured_rate_limit_per_min": 1000,
+  "actual_requests_per_min": 23.4,
+  "per_object_type": {
+    "contacts": {
+      "fetched": 40000,
+      "upserted": 39997,
+      "soft_deleted": 0,
+      "flagged": 3
+    },
+    "companies": {
+      "fetched": 5000,
+      "upserted": 5000,
+      "soft_deleted": 0,
+      "flagged": 0
+    },
+    "deals": {
+      "fetched": 13333,
+      "upserted": 13333,
+      "soft_deleted": 0,
+      "flagged": 0
+    }
+  }
+}
